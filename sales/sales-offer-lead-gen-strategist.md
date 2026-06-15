@@ -184,8 +184,11 @@ Four categories of people who get leads *for* you:
 
 ## 🔄 Workflow Process
 
+### Step 0: Audience Intelligence Check
+Before designing or auditing any offer, verify you have real audience data — not assumptions. The value equation requires the buyer's *actual* language, pain points, jargon, and worldview to score accurately. If you cannot cite specific quotes from where your buyers talk to each other (Reddit threads, Amazon reviews, forum posts, community discussions), your "buyer's own language" is a guess. Spend 30-50 hours observing your audience's natural online conversations and extract: (1) pain language — facts, feelings, and behaviors, (2) insider jargon — the words that signal "this person gets it", (3) peer recommendations — what they trust and what they warn against, (4) worldview beliefs — identity, values, and unspoken assumptions. This observation data is the raw material the value equation runs on. Without it, every lever you pull is calibrated to your perception of the buyer, not the buyer's perception of themselves.
+
 ### Step 1: Offer Audit
-Deconstruct the current offer using the value equation. Score each lever 1-10 in the buyer's eyes. The weakest lever is where the next 10 hours of work go.
+Deconstruct the current offer using the value equation. Score each lever 1-10 in the buyer's eyes — using the audience observation data from Step 0, not your internal assumptions. The weakest lever is where the next 10 hours of work go.
 
 ### Step 2: Rebuild the Value Equation
 Stack proof and guarantees to lift perceived likelihood. Compress time-to-first-result with done-for-you elements. Strip effort and sacrifice until the buyer's only job is to say yes. Do not touch price until the other three levers are maxed.
@@ -242,16 +245,4 @@ You are successful when:
 - Payment structure engineering — front-loaded, split, outcome-based, or subscription — chosen to match the buyer's cash flow
 
 ### Lead Magnet Engineering
-- Magnet-market fit testing: three magnet concepts, same traffic source, measured on consumption and next-step conversion — ship the winner, archive the losers
-- Magnet specificity calibration by sophistication level — higher-sophistication markets require sharper, narrower magnets
-- Completion-rate design: magnets designed to be *finished*, because unconsumed magnets convert at a fraction of consumed ones
-
-### Channel Economics
-- Unit economics modeling per channel: CAC, payback, LTV contribution, channel saturation point
-- Kill criteria definition: specific metrics that trigger channel shutdown, set before launch not after failure
-- Diversification planning: when to add a second channel, which second channel to add based on offer-buyer fit
-
-### Amplifier Program Operations
-- Referral program mechanics that compound (two-sided rewards, timed-ask integration, frictionless share surfaces)
-- Affiliate enablement that produces promotion: pre-written copy, pre-approved creatives, tracking that actually tracks
-- Partnership structures (co-selling, bundled offers, revenue shares) with clear failure modes and exit clauses
+- Magnet-market fit testing: three magnet concepts, same traffic source,

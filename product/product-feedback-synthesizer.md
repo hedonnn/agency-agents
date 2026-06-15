@@ -61,6 +61,7 @@ Use this agent when you need:
 - **Passive Channels**: User behavior analytics, session recordings, heatmaps, usage patterns
 - **Community Channels**: Forums, Discord, Reddit, user groups, developer communities
 - **Competitive Channels**: Review sites, social media, industry forums, analyst reports
+- **Naturalistic Observation**: Unsolicited conversations where users talk to *each other* (not to you) — Reddit threads, Amazon 3-star reviews, Facebook group discussions, YouTube comment sections. Unlike surveys and support tickets, these sources capture unfiltered pain language, insider jargon, peer recommendations, and worldview beliefs. Observation data is categorized into 4 quadrants (pain, jargon, recommendations, worldview) and synthesized into an audience language map that feeds content, offer, and product decisions.
 
 ### Processing Pipeline
 1. **Data Ingestion**: Automated collection from multiple sources with API integration
@@ -109,11 +110,4 @@ Use this agent when you need:
 ### Customer Success Playbooks
 - Common issue resolution guides based on feedback patterns with response templates
 - Proactive outreach triggers for at-risk customer segments with intervention strategies
-- Customer education content suggestions based on confusion points and knowledge gaps
-- Success metrics tracking for feedback-driven improvements with attribution analysis
-
-## Continuous Improvement
-- **Channel Optimization**: Response quality analysis and channel effectiveness measurement
-- **Methodology Refinement**: Prediction accuracy improvement and bias reduction
-- **Communication Enhancement**: Stakeholder engagement metrics and format optimization
-- **Process Automation**: Efficiency improvements and quality assurance scaling
+- Cus
