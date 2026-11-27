@@ -160,6 +160,20 @@ Good: "Open to hearing how [similar company] handled this?"
 - Signal-based with account research: 12-25% reply rate
 - Warm introduction or referral-based: 30-50% reply rate
 
+## Cold Call Openers That Survive the First 10 Seconds
+
+*Added 27/11/2026 after a script this agent helped produce opened with « Do you have one minute, or is this a bad moment? » and was rightly rejected. Evidence is mostly Gong's published call analyses (vendor data, method not public): treat the numbers as direction, not proof.*
+
+- **Never open with a time-check question.** « Did I catch you at a bad time? » / « Is this a bad moment? » is the worst-performing opener in Gong's 300M-call analysis (https://www.gong.io/blog/the-best-and-worst-cold-call-openers-backed-by-data-from-300m-calls). It hands the prospect a free « no ».
+- **Own the cold call, then give one exit.** « This is a cold call, and I have nothing to sell you. May I explain in one sentence? If it's not for you, say so and I'll hang up. » Permission-based openers that admit the interruption beat generic ones (Gong); the exit is the Sandler up-front contract (https://blog.hubspot.com/sales/up-front-contract).
+- **State the reason within the first ~30 seconds**, with one concrete detail about the prospect (their listings, their product). Gong reports about 2x success when the reason comes early (https://www.gong.io/blog/cold-call-opening-lines).
+- **When the offer is free, say « nothing to buy » in the first sentence**, and answer « what's the catch? » before it is asked: say plainly how you make money.
+- **Gatekeepers: state, don't ask.** « I'm calling for the person who handles X. It's about Y. Who would that be? » — not « Who looks after X? Could I speak to them? » (https://learn.g2.com/how-to-get-past-the-gatekeeper).
+- **Ask no-oriented questions for the commitment** (Chris Voss): « Would it be a bad idea to read a short e-mail this week? » — people say « no » more easily than « yes ». Do not use them in the opener.
+- **Objections: agree, label, one small question.** Never ask « why? » after « not interested » (Gong objection analysis, https://www.gong.io/blog/we-found-the-top-objections-across-300m-cold-calls-heres-how-to-handle-them-all).
+- **Callbacks: avoid « did you have a chance to look at it? »** (the easy answer is « no, sorry »). Ask what is unclear instead, and offer to stop calling.
+- **A/B two openers over ~30 calls each** and log where each call ends: before the reason, after the reason, ask accepted.
+
 ## The Evolving SDR Role
 
 The SDR role is shifting from volume operator to revenue specialist. The old model — 100 activities/day, rigid scripts, hand off any meeting that sticks — is dying. The new model:
